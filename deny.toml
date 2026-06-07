@@ -62,6 +62,11 @@ allow = [
 # The confidence threshold for detecting a license from license text.
 confidence-threshold = 0.8
 
+# This crate currently has no dependencies, so none of the allowed licenses
+# above are "encountered". Keep the allowlist staged for future deps without
+# warning on the unused entries today.
+unused-allowed-license = "allow"
+
 # Allow 1 or more licenses on a per-crate basis
 exceptions = []
 
