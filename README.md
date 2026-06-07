@@ -1,6 +1,7 @@
 [![Build and Test](https://github.com/ImperialBower/tricktaking/actions/workflows/CI.yaml/badge.svg)](https://github.com/ImperialBower/tricktaking/actions/workflows/CI.yaml)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue?style=flat-square)](LICENSE-APACHE)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE-MIT)
+[![AI BOM](https://img.shields.io/badge/AI--BOM-tracked-blueviolet?style=flat-square)](./AI-BOM.md)
 
 ---
 
