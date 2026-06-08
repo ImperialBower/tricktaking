@@ -97,6 +97,20 @@ Verified scoring (from the test suite):
 - Spades — bid 4 / take 5 = **41** (one bag), set = **−40**, nil made = **+100**,
   nil broken = **−100**.
 
+## Example
+
+A runnable tour of all three layers lives in `examples/showcase.rs` — the shared
+core (`must_follow`, `trick_winner`), bridge and spades as `TrickTaking` impls,
+and a full spades hand driven through the generic `run` engine including the
+`view_for` hidden-information projection:
+
+```
+$ cargo run --example showcase
+```
+
+(Cargo discovers files in `examples/` automatically — no `Cargo.toml` entry
+needed. Add `-r` for an optimized build.)
+
 ## Adding a game
 
 Hearts slots in with no new machinery: `trump` returns `Trump::NoTrump`, a
